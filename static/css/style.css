@@ -6,8 +6,8 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: linear-gradient(135deg, #43a047, #66bb6a);
-    color: #fff;
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    color: #fefefe;
     text-align: center;
     height: 100vh;
     display: flex;
@@ -17,27 +17,32 @@ body {
 }
 
 .container {
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
+    background: rgba(255, 215, 0, 0.1);
+    backdrop-filter: blur(12px);
     border-radius: 20px;
     padding: 40px 60px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.3);
     max-width: 600px;
-    transition: transform 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 215, 0, 0.3);
 }
 
 .container:hover {
-    transform: scale(1.02);
+    transform: scale(1.03);
+    box-shadow: 0 15px 30px rgba(255, 215, 0, 0.5);
 }
 
 h1 {
     font-size: 2.4em;
     margin-bottom: 10px;
+    color: #ffeb3b;
+    text-shadow: 0 0 10px rgba(255, 235, 59, 0.5);
 }
 
 .info-box {
     margin-top: 15px;
     font-size: 1em;
+    color: #f0f0f0;
 }
 
 .input-box {
@@ -47,10 +52,17 @@ h1 {
 .input-box input {
     padding: 10px 15px;
     border-radius: 10px;
-    border: none;
+    border: 1px solid #ffeb3b;
     outline: none;
     width: 60%;
     font-size: 1em;
+    background: #1a1a1a;
+    color: #ffeb3b;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    box-shadow: 0 0 10px #ffeb3b;
 }
 
 .input-box button {
@@ -59,25 +71,29 @@ h1 {
     border: none;
     margin-left: 10px;
     cursor: pointer;
-    background: #fff;
-    color: #2e7d32;
+    background: #ffeb3b;
+    color: #000;
     font-weight: 600;
     transition: 0.3s;
 }
 
 .input-box button:hover {
-    background: #c8e6c9;
+    background: #ffd600;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255, 235, 59, 0.4);
 }
 
 #mensagem {
     margin-top: 20px;
     font-size: 1.2em;
     font-weight: 500;
+    color: #fff59d;
 }
 
 footer {
     position: absolute;
     bottom: 20px;
     font-size: 0.9em;
-    color: #e8f5e9;
+    color: #fbc02d;
+    opacity: 0.8;
 }

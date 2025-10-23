@@ -114,14 +114,7 @@ Abra seu navegador e acesse o endereço:
 
 | Detalhe | Contato |
 | :--- | :--- |
-| **Nome** | Nathanael Jorge dos Santos |
-| **Formação** | Desenvolvedor Full Stack em formação | FAPESQ | UEPB |
-| **Email** | 📧 nathanaeljorge.dev@gmail.com |
-
------
-
-## 📄 Licença
-
-Este projeto está licenciado sob a [MIT License](https://www.google.com/search?q=LICENSE).
-
------
+| **Nome** | Pedro Henrique Ramos Pereira |
+| **Formação** | Desenvolvedor Backend em formação | FAPESQ | UEPB |
+| **Email** | 📧 pedrohramos083@gmail.com |
+| **LinkedIn** | https://www.linkedin.com/in/pedro-henrique-ramos-44424737b |

@@ -39,6 +39,6 @@ build/
 .DS_Store
 Thumbs.db
 
-# Arquivos de deploy e backups
+#  Arquivos de deploy e backups
 *.env
 *.orig
